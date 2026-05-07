@@ -1,0 +1,11 @@
+transcript_id,call_type,customer_name,transcript_text
+T001,support,Acme Corp,"Customer is frustrated because login is failing and the dashboard is not loading."
+T002,external,Beta Inc,"Customer mentioned renewal concerns and said the platform is too expensive compared to a competitor."
+T003,internal,Internal,"Engineering team discussed root cause analysis and hotfix for API timeout issue."
+T004,support,Delta LLC,"Customer asked about invoice charges and billing details."
+T005,external,Omega Inc,"Customer is happy with the product but requested a new reporting feature."
+T006,internal,Internal,"Product and engineering teams discussed roadmap priority for upcoming sprint."
+T007,support,Northwind,"Customer reported slow API response and repeated timeout errors."
+T008,external,BlueSoft,"Customer adoption is low and they need onboarding and training."
+T009,support,GreenTech,"Customer said the issue was resolved and support was very helpful."
+T010,external,Star Corp,"Customer may cancel renewal because of missing integration features."
